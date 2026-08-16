@@ -31,7 +31,7 @@ Each poll cycle: Connect -> Send HTTP POST -> Receive response -> Parse via Cont
 
 | Parameter | Description | Example |
 |-----------|-------------|---------|
-| `LMS_IP` | IP address of your LMS server | `192.168.1.180` |
+| `LMS_IP` | IP address of your LMS server | `192.168.1.100` |
 | `DefaultPlayer` | Player name to control | `Music Room` |
 
 ### SIMPL Windows Wiring
